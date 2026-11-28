@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-11-28T17:10:06.772Z",
+  "updatedAt": "2026-11-28T17:10:17.709Z",
   "entries": {
     "2026-09-02": [
       {
@@ -1877,6 +1877,26 @@
         "note": "",
         "person": "_legacy",
         "ts": 1795885806049
+      },
+      {
+        "id": "1795885812666_zepdb",
+        "time": "20:10",
+        "amount": 530,
+        "method": "card",
+        "shift": "evening",
+        "note": "",
+        "person": "_legacy",
+        "ts": 1795885812666
+      },
+      {
+        "id": "1795885816552_5syrd",
+        "time": "20:10",
+        "amount": 200,
+        "method": "card",
+        "shift": "evening",
+        "note": "",
+        "person": "_legacy",
+        "ts": 1795885816552
       }
     ]
   },
