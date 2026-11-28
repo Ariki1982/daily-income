@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-11-28T17:10:24.694Z",
+  "updatedAt": "2026-11-28T18:35:12.202Z",
   "entries": {
     "2026-09-02": [
       {
@@ -1907,6 +1907,16 @@
         "note": "",
         "person": "_legacy",
         "ts": 1795885820064
+      },
+      {
+        "id": "1795890912093_7f7ok",
+        "time": "21:35",
+        "amount": 100,
+        "method": "card",
+        "shift": "evening",
+        "note": "",
+        "person": "_legacy",
+        "ts": 1795890912095
       }
     ]
   },
@@ -2325,9 +2335,9 @@
     "2026-11-28": {
       "_legacy": {
         "new": 5,
-        "followup": 2,
-        "services": 9,
-        "ts": 1795885779184
+        "followup": 3,
+        "services": 10,
+        "ts": 1795890910903
       }
     }
   },
