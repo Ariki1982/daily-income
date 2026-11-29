@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-11-29T06:17:14.627Z",
+  "updatedAt": "2026-11-29T16:03:38.928Z",
   "entries": {
     "2026-09-02": [
       {
@@ -2356,8 +2356,8 @@
       "_legacy": {
         "new": 0,
         "followup": 0,
-        "services": 1,
-        "ts": 1795933000233
+        "services": 3,
+        "ts": 1795968217779
       }
     }
   },
