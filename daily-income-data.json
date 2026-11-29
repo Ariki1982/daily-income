@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-11-29T06:16:42.183Z",
+  "updatedAt": "2026-11-29T06:16:44.877Z",
   "entries": {
     "2026-09-02": [
       {
@@ -1917,6 +1917,18 @@
         "note": "",
         "person": "_legacy",
         "ts": 1795890912095
+      }
+    ],
+    "2026-11-29": [
+      {
+        "id": "1795933002515_2ov53",
+        "time": "09:16",
+        "amount": 216,
+        "method": "cash",
+        "shift": "morning",
+        "note": "",
+        "person": "_legacy",
+        "ts": 1795933002515
       }
     ]
   },
