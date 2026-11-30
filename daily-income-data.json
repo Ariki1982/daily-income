@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-11-29T17:10:55.305Z",
+  "updatedAt": "2026-11-30T08:54:45.046Z",
   "entries": {
     "2026-09-02": [
       {
@@ -1933,11 +1933,11 @@
         "id": "1795968222888_jjxad",
         "time": "19:03",
         "amount": 200,
-        "method": "cash",
-        "shift": "morning",
+        "method": "card",
+        "shift": "evening",
         "note": "",
         "person": "_legacy",
-        "ts": 1795968222890
+        "ts": 1796028881033
       },
       {
         "id": "1795968245235_ps89t",
