@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-12-24T06:32:52.741Z",
+  "updatedAt": "2026-12-24T06:33:11.838Z",
   "entries": {
     "2026-09-02": [
       {
@@ -2334,6 +2334,16 @@
         "note": "",
         "person": "p_1790953677632_he1e",
         "ts": 1798093970275
+      },
+      {
+        "id": "1798093989529_lmrbo",
+        "time": "09:33",
+        "amount": 350,
+        "method": "card",
+        "shift": "morning",
+        "note": "",
+        "person": "p_1790953677632_he1e",
+        "ts": 1798093989529
       }
     ]
   },
