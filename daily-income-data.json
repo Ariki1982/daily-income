@@ -1,7 +1,7 @@
 {
   "app": "daily-income",
   "version": 2,
-  "updatedAt": "2026-12-24T06:23:47.070Z",
+  "updatedAt": "2026-12-24T06:24:28.718Z",
   "entries": {
     "2026-09-02": [
       {
@@ -2248,6 +2248,16 @@
         "note": "",
         "person": "p_1790953677632_he1e",
         "ts": 1798093425069
+      },
+      {
+        "id": "1798093466737_cgcv6",
+        "time": "09:24",
+        "amount": 120,
+        "method": "cash",
+        "shift": "callout",
+        "note": "",
+        "person": "p_1790953677632_he1e",
+        "ts": 1798093466737
       }
     ]
   },
